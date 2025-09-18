@@ -1,4 +1,4 @@
-package Entidades;
+package Entidades.EntidadesT1;
 
 import lombok.*;
 

@@ -1,4 +1,4 @@
-package Entidades;
+package Entidades.EntidadesT1;
 
 import java.time.LocalTime;
 import java.util.HashSet;
@@ -22,5 +22,6 @@ public class Sucursal {
     private Domicilio domicilioSuc;
     private Empresa empresaSuc;
 
-
+    @Builder.Default
+    private Set<SucursalArticulo> Articulossucursal = new HashSet<>();
 }
